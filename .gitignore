@@ -6,3 +6,4 @@ Week_7_Homework/Week_7_Homework.zip
 packages_for_lambda
 src/notebooks/dim_company.csv
 src/notebooks/dim_payment_type.csv
+.env
